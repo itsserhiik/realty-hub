@@ -1,6 +1,6 @@
 # Real Estate Playwright Tests
 
-Automated end-to-end tests for the real estate website: m-metrazh.ua
+Automated end-to-end tests for the real estate website
 
 ## About the project
 
